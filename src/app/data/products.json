@@ -1,0 +1,83 @@
+[
+    {
+        "id": "run_001",
+        "name": "Nike",
+        "description": "High performance running shoes",
+        "price": 120.22,
+        "category": "running",
+        "brand": "Nike",
+        "rating": 4.4,
+        "colors": ["black/white", "blue/white"],
+        "features": ["zoom air", "breathable", "lightweight"],
+        "instock": true,
+        "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/dbd70969-2810-4e8d-8dd0-0d7badedc5ef/W+NIKE+VOMERO+PLUS.png"
+    },
+
+    {
+        "id": "hike_001",
+        "name": "hike",
+        "description": "High performance running shoes",
+        "price": 100.22,
+        "category": "running",
+        "brand": "Nike",
+        "rating": 4.4,
+        "colors": ["black/white", "blue/white"],
+        "features": ["zoom air", "breathable", "lightweight"],
+        "instock": true,
+        "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/ce5a1500-38e7-410f-ac46-d299022fe6fe/W+NIKE+VOMERO+PLUS.png"
+    },
+    {
+        "id": "run_002",
+        "name": "Nike",
+        "description": "High performance running shoes",
+        "price": 120.22,
+        "category": "running",
+        "brand": "Nike",
+        "rating": 4.4,
+        "colors": ["black/white", "blue/white"],
+        "features": ["zoom air", "breathable", "lightweight"],
+        "instock": true,
+        "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/dbd70969-2810-4e8d-8dd0-0d7badedc5ef/W+NIKE+VOMERO+PLUS.png"
+    },
+
+    {
+        "id": "hike_002",
+        "name": "hike",
+        "description": "High performance running shoes",
+        "price": 100.22,
+        "category": "running",
+        "brand": "Nike",
+        "rating": 4.4,
+        "colors": ["black/white", "blue/white"],
+        "features": ["zoom air", "breathable", "lightweight"],
+        "instock": true,
+        "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/ce5a1500-38e7-410f-ac46-d299022fe6fe/W+NIKE+VOMERO+PLUS.png"
+    },
+    {
+        "id": "run_003",
+        "name": "Nike",
+        "description": "High performance running shoes",
+        "price": 120.22,
+        "category": "running",
+        "brand": "Nike",
+        "rating": 4.4,
+        "colors": ["black/white", "blue/white"],
+        "features": ["zoom air", "breathable", "lightweight"],
+        "instock": true,
+        "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/dbd70969-2810-4e8d-8dd0-0d7badedc5ef/W+NIKE+VOMERO+PLUS.png"
+    },
+
+    {
+        "id": "hike_003",
+        "name": "hike",
+        "description": "High performance running shoes",
+        "price": 100.22,
+        "category": "running",
+        "brand": "Nike",
+        "rating": 4.4,
+        "colors": ["black/white", "blue/white"],
+        "features": ["zoom air", "breathable", "lightweight"],
+        "instock": true,
+        "image": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/ce5a1500-38e7-410f-ac46-d299022fe6fe/W+NIKE+VOMERO+PLUS.png"
+    }
+]
