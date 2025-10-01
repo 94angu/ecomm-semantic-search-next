@@ -13,30 +13,11 @@ with Next.js, Hugging Face & Pinecone
 
 ---
 
-## 📂 Project Structure
+## Tech Stack
 
-src/
-├── app/
-│   ├── api/
-│   │   └── search/
-│   │       └── route.ts          # Search API endpoint (semantic search handler)
-│   │
-│   ├── components/               # Reusable UI components
-│   │   ├── ProductCard.tsx
-│   │   ├── ProductGrid.tsx
-│   │   └── SearchFilter.tsx
-│   │
-│   ├── data/
-│   │   └── products.json         # Sample product catalog
-│   │
-│   ├── lib/
-│   │   └── pinecone.ts           # Pinecone client setup
-│   │
-│   ├── scripts/
-│   │   └── seed-pinecone.ts      # Script to generate embeddings & seed Pinecone index
-│   │
-│   ├── types/
-│   │   └── index.ts              # Shared TypeScript types
-│   │
-│   └── page.tsx                  # Home page (search UI)
+- [Next.js](https://nextjs.org/)  
+- [Pinecone Vector Database](https://www.pinecone.io/)  
+- [Hugging Face Inference API](https://huggingface.co/)  
+- [TypeScript](https://www.typescriptlang.org/)  
+- [Tailwind CSS](https://tailwindcss.com/) 
 
